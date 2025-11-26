@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About • Fira Elite Spa & Massage</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --emerald: #0F5132;
+      --gold: #C9A86A;
+      --cream: #FFF9F0;
+      --dark: #0b0b0b;
+    }
+
+    body{
+      font-family: 'Inter', sans-serif;
+      background: var(--cream);
+      color: var(--dark);
+    }
+
+    .navbar-brand{
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+      color: var(--emerald) !important;
+    }
+
+    .hero-about{
+      background: url('Bienestar en Cada Toque.jpg') center/cover no-repeat;
+      height: 60vh;
+      position: relative;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      color:white;
+    }
+    .hero-about::after{
+      content:"";
+      position:absolute;
+      inset:0;
+      background:rgba(15,81,50,0.55);
+    }
+    .hero-about h1{
+      position:relative;
+      z-index:2;
+      font-family:'Playfair Display', serif;
+      font-size:3.2rem;
+      font-weight:600;
+    }
+
+    .section-title{
+      font-family:'Playfair Display', serif;
+      font-size:2.2rem;
+      font-weight:600;
+      color:var(--emerald);
+    }
+
+    .icon-circle{
+      width:60px;
+      height:60px;
+      border-radius:50%;
+      background:var(--emerald);
+      color:white;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-size:1.5rem;
+      margin-bottom:1rem;
+    }
+    
+        .btn-gold{
+            background:var(--gold);
+            color:var(--emerald);
+            font-weight:600;
+            border:none;
+        }
+        .btn-gold:hover{
+            background:#b8942e;
+            color:#fff;
+        }
+
+        /* Modal Header */
+        .modal-header{
+            background:var(--emerald);
+            color:#fff;
+        }
+
+        .pay-box{
+            background:#e9fff3;
+            border-left:4px solid var(--emerald);
+            padding:12px;
+            border-radius:8px;
+            margin-bottom:12px;
+        }
+
+    footer{
+      background:var(--emerald);
+      color:white;
+      padding:2rem 0;
+      font-size:0.9rem;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg bg-light shadow-sm sticky-top">
+  <div class="container">
+        <a class="navbar-brand" href="index.html"><img src="1001197800.png" alt="" srcset="" width="120" height="65"></a>
+
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="service.html">Services</a></li>
+        <li class="nav-item"><a class="nav-link active" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        <li class="nav-item ms-3"><a class="btn btn-outline-dark" onclick="openAgreement()">Book Now</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero-about">
+  <h1>About Us</h1>
+</div>
+
+<!-- ABOUT SECTION -->
+<section class="py-5">
+  <div class="container">
+    <h2 class="section-title mb-3">Our Story</h2>
+    <p class="lead">
+      Fira Elite Spa & Massage was founded with one purpose — to create a sanctuary where the mind, body, and spirit find peace. 
+      Our space was crafted for those who desire more than a massage; they desire an experience of healing, connection, and deep relaxation.
+    </p>
+    <p>
+      With expert therapists, premium oils, and a signature therapeutic approach, we blend modern techniques with ancient traditions to provide a luxurious, refreshing, and personalized experience.
+    </p>
+
+    <hr class="my-5">
+  </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="py-5 bg-white">
+  <div class="container">
+    <h2 class="section-title text-center mb-5">Why Choose Fira Elite?</h2>
+
+    <div class="row g-4 text-center">
+      <div class="col-md-4">
+        <div class="icon-circle">🌿</div>
+        <h5 class="fw-bold">Holistic Healing</h5>
+        <p>We don’t just treat the body — we restore the entire being through intentional touch and therapeutic technique.</p>
+      </div>
+
+      <div class="col-md-4">
+        <div class="icon-circle">✨</div>
+        <h5 class="fw-bold">Luxury Experience</h5>
+        <p>Our serene environment, premium oils, and soothing rituals create a calm you can feel immediately.</p>
+      </div>
+
+      <div class="col-md-4">
+        <div class="icon-circle">🤝</div>
+        <h5 class="fw-bold">Expert Therapists</h5>
+        <p>Every therapist is trained, certified, and hand–selected for excellence in deep tissue, relaxation, and advanced techniques.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- IMAGE + TEXT SECTION -->
+<section class="py-5">
+  <div class="container">
+    <div class="row align-items-center g-4">
+      <div class="col-lg-6">
+        <img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?q=80&w=1200&auto=format&fit=crop" class="img-fluid rounded">
+      </div>
+      <div class="col-lg-6">
+        <h2 class="section-title mb-3">A Space Designed for Wellness</h2>
+        <p>
+          From the lighting to the music to the scent of the room—every detail of our spa is intentionally curated to create 
+          a transformative experience. We believe healing happens in peaceful environments, and that’s what we provide.
+        </p>
+        <p>
+          Whether you're visiting for stress relief, chronic pain, rejuvenation, or self-care, our therapists are ready to guide you into deep relaxation.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="py-5 text-center" style="background:var(--emerald); color:white;">
+  <h3 class="mb-3" style="font-family:'Playfair Display', serif;">Ready to Relax, Restore & Renew?</h3>
+  <p>Book an appointment and let our expert therapists take care of you.</p>
+  <a class="btn btn-light px-4 py-2" onclick="openAgreement()">Book Now</a>
+</section>
+
+<!-- BOOKING AGREEMENT MODAL -->
+<div class="modal fade" id="bookingAgreement" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <h5 class="modal-title">Booking Agreement</h5>
+                <button class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+
+            <div class="modal-body">
+                <div class="pay-box">
+                    <strong>Important:</strong> You must pay <b>60% upfront</b> to secure your booking.
+                </div>
+
+                <p>Please agree before proceeding:</p>
+
+                <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="agreeTerms">
+                    <label class="form-check-label">I agree to the terms and payments.</label>
+                </div>
+
+                <button id="proceedBtn" class="btn btn-gold w-100 mt-3" disabled>
+                    Proceed to Booking Form
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- BOOKING FORM MODAL -->
+<div class="modal fade" id="bookingForm" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <h5 class="modal-title">Complete Your Booking</h5>
+                <button class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+
+            <div class="modal-body">
+                             <form action="https://formspree.io/f/xkglwkyj" method="POST">
+
+    <label class="form-label">Full Name</label>
+    <input class="form-control" type="text" name="fullname" required>
+
+     <label class="form-label">Phone Number</label>
+    <input class="form-control" type="text" name="phoneno" required>
+
+    <label class="form-label mt-3">Massage Type</label>
+    <select class="form-control" name="massage_type" required>
+        <option value="Full Body Massage">Full Body Massage</option>
+        <option value="Deep Tissue Massage">Deep Tissue Massage</option>
+        <option value="Couple Ritual">Couple Ritual</option>
+    </select>
+
+    
+
+    <label class="form-label">Preferred Date</label>
+    <input class="form-control" type="date" name="preferred_date" required>
+
+    <button class="btn btn-gold w-100 mt-4">Submit Booking</button>
+</form>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container text-center">
+    <p class="mb-0">© <span id="year"></span> Fira Elite Spa & Massage • All Rights Reserved</p>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+     function openAgreement(){
+        new bootstrap.Modal(document.getElementById("bookingAgreement")).show();
+    }
+
+    const agreeTerms = document.getElementById("agreeTerms");
+    const proceedBtn = document.getElementById("proceedBtn");
+
+    agreeTerms.addEventListener("change", () => {
+        proceedBtn.disabled = !agreeTerms.checked;
+    });
+
+    proceedBtn.addEventListener("click", () => {
+        const modal1 = bootstrap.Modal.getInstance(document.getElementById("bookingAgreement"));
+        modal1.hide();
+
+        new bootstrap.Modal(document.getElementById("bookingForm")).show();
+    });
+</script>
+</body>
+</html>

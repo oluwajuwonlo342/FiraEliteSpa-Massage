@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Fira Elite Spa & Massage</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --emerald: #0F5132;
+      --gold: #C9A86A;
+      --cream: #FFF9F0;
+      --dark: #0b0b0b;
+    }
+
+    body{
+      background: var(--cream);
+      font-family: 'Inter', sans-serif;
+      color: var(--dark);
+    }
+
+    /* Navbar */
+    .navbar-brand{
+      font-family:'Playfair Display', serif;
+      font-weight:700;
+      color:var(--emerald) !important;
+    }
+
+    /* Header */
+    .contact-header{
+      background: linear-gradient(rgba(15, 81, 50, 0.65), rgba(0,0,0,0.7)),
+      url('https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?q=80&w=1200&auto=format&fit=crop');
+      height: 55vh;
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+    }
+    .contact-header h1{
+      font-family: 'Playfair Display', serif;
+      font-size: 3.2rem;
+    }
+
+    /* Card & Form Styling */
+    .contact-card{
+      background: white;
+      border-radius: 10px;
+      padding: 2rem;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    .btn-accent{
+      background: var(--gold);
+      color: var(--emerald);
+      font-weight: 600;
+      border: none;
+    }
+
+    .btn-accent:hover{
+      background: #b89455;
+      color: #fff;
+    }
+
+    footer{
+      background: var(--emerald);
+      color: white;
+      padding: 2rem 0;
+    }
+
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top shadow-sm">
+  <div class="container">
+    
+        <a class="navbar-brand" href="index.html"><img src="1001197800.png" alt="" srcset="" width="120" height="65"></a>
+
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html#services">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HEADER -->
+<header class="contact-header">
+  <h1>Contact & Bookings</h1>
+</header>
+
+<!-- MAIN CONTENT -->
+<section class="py-5">
+  <div class="container">
+    <div class="row g-4">
+
+      <!-- Contact Form -->
+      <div class="col-lg-6">
+        <div class="contact-card">
+          <h3 class="mb-3" style="font-family:'Playfair Display', serif;">Send Us a Message</h3>
+          <form 
+  id="contactForm"
+  action="https://formspree.io/f/xkglwkyj" 
+  method="POST" 
+  class="mt-4"
+>
+    <div class="mb-3">
+        <label class="form-label">Full name</label>
+        <input class="form-control" type="text" name="fullname" required>
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Email</label>
+        <input class="form-control" type="email" name="email" required>
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Message</label>
+        <textarea class="form-control" name="message" rows="4" required></textarea>
+    </div>
+
+    <!-- OPTIONAL redirect after submission -->
+    <input type="hidden" name="_redirect" value="https://yourwebsite.com/thank-you.html">
+
+    <button class="btn btn-accent" type="submit">Send Message</button>
+</form>
+
+        </div>
+      </div>
+
+      <!-- Contact Details -->
+      <div class="col-lg-6">
+        <div class="contact-card">
+          <h3 class="mb-3" style="font-family:'Playfair Display', serif;">Reach Us</h3>
+
+          <!-- <p><strong>Address:</strong><br>123 Fira Lane, Wellness District</p> -->
+
+          <p><strong>Phone:</strong><br>+1 (555) 123-4567</p>
+
+          <p><strong>Email:</strong><br>hello@firaelite.com</p>
+
+          <hr>
+
+          
+
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container d-flex justify-content-between">
+    <div>
+      <h5 style="font-family:'Playfair Display', serif;">Fira Elite Spa & Massage</h5>
+      <p class="mb-0">Relax • Restore • Renew</p>
+    </div>
+    <div class="text-end">
+      <small>© <span id="year"></span> Fira Elite Spa. All Rights Reserved.</small>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+
+  // Form handler (demo)
+  document.getElementById("formContact").addEventListener("submit", function(e){
+    e.preventDefault();
+    alert("Thank you! We have received your message.");
+    this.reset();
+  });
+</script>
+
+</body>
+</html>

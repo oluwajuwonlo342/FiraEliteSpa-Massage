@@ -1,0 +1,434 @@
+<!doctype html>
+
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fira Elite Spa & Massage</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"> <!-- Google Fonts --> <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet"> <style>
+    :root{
+      --emerald: #0F5132; /* primary */
+      --gold: #C9A86A; /* accent */
+      --cream: #FFF9F0; /* secondary background */
+      --dark: #0b0b0b;
+    }
+    html,body{height:100%;}
+    body{
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+      color:var(--dark);
+      background:var(--cream);
+    }
+
+    /* Navbar */
+    .navbar-brand{font-family: 'Playfair Display', serif; font-weight:700; color:var(--emerald) !important}
+    .nav-link{color:rgba(0,0,0,0.6) !important}
+
+    /* Hero */
+    .hero{
+      background-image: url('Body massage Photos - Download Free High-Quality Pictures _ Freepik.jpg');
+      background-size:cover;
+      background-position:center;
+      min-height:70vh;
+      display:flex;
+      align-items:center;
+      color:#fff;
+      position:relative;
+    }
+    .hero::after{
+      content:'';position:absolute;inset:0;background:linear-gradient(180deg, rgba(15,81,50,0.55), rgba(0,0,0,0.6));
+    }
+    .hero-container{position:relative;z-index:2}
+    .hero h1{font-family:'Playfair Display', serif;font-size:2.8rem;font-weight:700;margin-bottom:0.6rem}
+    .hero p{max-width:640px}
+
+    /* Service cards strip */
+    .services-strip{background:#000;color:#fff;padding:2rem 0}
+    .service-card{background:#fff;color:#000;border-radius:6px;overflow:hidden}
+    .service-card img{height:180px;object-fit:cover}
+    .service-card .card-body{padding:1rem}
+
+
+
+
+    .pay-box{
+            background:#e9fff3;
+            border-left:4px solid var(--emerald);
+            padding:12px;
+            border-radius:8px;
+            margin-bottom:12px;
+        }
+
+        
+    /* Why choose section */
+    .why{padding:4rem 0}
+    .timeline-icon{width:48px;height:48px;border-radius:50%;background:var(--emerald);display:inline-flex;align-items:center;justify-content:center;color:#fff}
+
+
+    .modal-header {
+            background: #004d40;
+            color: #fff;
+        }
+        
+    /* Gallery */
+    .gallery-img{height:220px;object-fit:cover;border-radius:6px}
+
+    /* Footer */
+    footer{background:var(--emerald);color:#fff;padding:2rem 0}
+
+    /* Accent buttons */
+    .btn-accent{background:var(--gold);border:none;color:var(--emerald);font-weight:600}
+
+    /* Responsive tweaks */
+    @media(min-width:992px){
+      .hero h1{font-size:3.6rem}
+    }
+    .btn-gold {
+            background: #d4af37;
+            color: #fff;
+            font-weight: 600;
+            border-radius: 10px;
+        }
+        .btn-gold:hover {
+            background: #b8942e;
+            color: #fff;
+        }
+    .img-fluid{
+        height: 75vh;
+    }
+  </style></head>
+<body><!-- NAVBAR --><nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top shadow-sm">
+  <div class="container">
+    
+        <a class="navbar-brand" href="index.html"><img src="1001197800.png" alt="" srcset="" width="120" height="65"></a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="service.html">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        <li class="nav-item ms-3">
+            <button class="btn btn-gold mt-2" data-bs-toggle="modal" data-bs-target="#bookingModal">Book Now</button>
+
+
+
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav><!-- HERO / HOME --><header id="home" class="hero">
+  <div class="container hero-container">
+    <div class="row align-items-center">
+      <div class="col-lg-7 text-white">
+        <h1>Fira Elite Spa and Massage</h1>
+        <p class="lead">At Fira Elite Spa & Massage we specialize in providing exceptional therapeutic and relaxation treatments. Our team of highly skilled therapists will help you relax, restore and renew your body, mind, and spirit.</p>
+        <div class="mt-4">
+          <a class="btn btn-accent me-2" href="service.html">Explore Services</a>
+          <a class="btn btn-outline-light"  data-bs-toggle="modal" data-bs-target="#bookingModal">Book Appointment</a>
+        </div>
+      </div>
+      <div class="col-lg-5 d-none d-lg-block">
+        <!-- decorative right column could hold an image or spa cards -->
+      </div>
+    </div>
+  </div>
+</header><!-- Services strip with carousel (like image) --><section class="services-strip">
+  <div class="container">
+    <h3 class="text-white mb-4">Customize perfect massage!</h3>
+    <div id="servicesCarousel" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <div class="row g-3">
+            <div class="col-md-3">
+              <div class="service-card card">
+                <img src="https://images.unsplash.com/photo-1582719478250-8f5a04b1b9b9?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=" class="card-img-top" alt="Shiatsu">
+                <div class="card-body text-center">
+                  <h5 class="card-title">Shiatsu</h5>
+                  <p class="mb-2">A Japanese style of massage with a few different schools of thought.</p>
+                  <a class="btn btn-sm btn-outline-success" href="#services">Read More</a>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div class="service-card card">
+                <img src="https://images.unsplash.com/photo-1505751172876-fa1923c5c528?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=" class="card-img-top" alt="Lomi Lomi">
+                <div class="card-body text-center">
+                  <h5 class="card-title">Hawaiian Lomi Lomi</h5>
+                  <p class="mb-2">Traditional flowing, soothing massage that is relaxing for the whole body.</p>
+                  <a class="btn btn-sm btn-outline-success" href="#services">Read More</a>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div class="service-card card">
+                <img src="https://images.unsplash.com/photo-1582719478250-8f5a04b1b9b9?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=" class="card-img-top" alt="Deep Tissue">
+                <div class="card-body text-center">
+                  <h5 class="card-title">Deep Tissue</h5>
+                  <p class="mb-2">Firm pressure targeted at deeper muscles to relieve tension.</p>
+                  <a class="btn btn-sm btn-outline-success" href="#services">Read More</a>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div class="service-card card">
+                <img src="https://images.unsplash.com/photo-1556228453-6d8be3fb9c6a?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=" class="card-img-top" alt="Reflexology">
+                <div class="card-body text-center">
+                  <h5 class="card-title">Reflexology & Facial Massage</h5>
+                  <p class="mb-2">Relaxing, very point-focused treatments that restore balance.</p>
+                  <a class="btn btn-sm btn-outline-success" href="#services">Read More</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Repeat carousel-item for more slides if desired -->
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#servicesCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#servicesCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+  </div>
+</section><!-- MAIN CONTENT (Services Page Section) --><section id="services" class="py-5">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-lg-6">
+        <h2 class="mb-3" style="font-family:'Playfair Display', serif;">Our Services</h2>
+        <p>We provide personalized treatments tailored to your needs — from relaxation massages to therapeutic deep tissue, reflexology, and signature rituals.</p><ul class="list-unstyled mt-4">
+      <li class="mb-3"><strong>Signature Fira Massage</strong> — 60 / 90 minutes, oils selected by therapist.</li>
+      <li class="mb-3"><strong>Deep Tissue Therapy</strong> — for chronic tension relief.</li>
+      <li class="mb-3"><strong>Couples Ritual</strong> — side-by-side treatments with refreshments.</li>
+      <li class="mb-3"><strong>Facial & Reflexology</strong> — boost circulation and relaxation.</li>
+    </ul>
+
+    <a class="btn btn-accent mt-3"   data-bs-toggle="modal" data-bs-target="#bookingModal">Book an Appointment</a>
+  </div>
+  <div class="col-lg-6">
+    <img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=" alt="services" class="img-fluid rounded">
+  </div>
+</div>
+
+  </div>
+</section><!-- ABOUT SECTION --><section id="about" class="py-5 bg-white">
+  <div class="container why">
+    <div class="row">
+      <div class="col-lg-6">
+        <h3 style="font-family:'Playfair Display', serif;">Why Choose Fira Elite Spa & Massage?</h3>
+        <p>Choosing the right massage center is essential to ensuring you receive a relaxed, restorative, and remarkable experience.</p><div class="mt-4">
+      <div class="d-flex mb-3">
+        <div class="me-3 timeline-icon">E</div>
+        <div>
+          <h5>Experience</h5>
+          <p class="mb-0">Years of practice and expertly trained therapists.</p>
+        </div>
+      </div>
+
+      <div class="d-flex mb-3">
+        <div class="me-3 timeline-icon">P</div>
+        <div>
+          <h5>Personalized Approach</h5>
+          <p class="mb-0">Treatment plans tailored to your needs.</p>
+        </div>
+      </div>
+
+      <div class="d-flex mb-3">
+        <div class="me-3 timeline-icon">L</div>
+        <div>
+          <h5>Professional Environment</h5>
+          <p class="mb-0">Clean, calm, and premium facilities.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+  <div class="col-lg-6">
+    <img src="Bienestar en Cada Toque.jpg" class="img-fluid rounded" alt="about spa" >
+  </div>
+</div>
+
+  </div>
+</section><!-- GALLERY --><section id="gallery" class="py-5">
+  <div class="container">
+    <h3 class="mb-4" style="font-family:'Playfair Display', serif;">Gallery</h3>
+    <div class="row g-3">
+      <div class="col-6 col-md-4 col-lg-3">
+        <img src="Massage Therapy Room.jpg" class="gallery-img w-100" alt="g1">
+      </div>
+      <div class="col-6 col-md-4 col-lg-3">
+        <img src="download (7).jpg" class="gallery-img w-100" alt="g2">
+      </div>
+      <div class="col-6 col-md-4 col-lg-3">
+        <img src="download (6).jpg" class="gallery-img w-100" alt="g3">
+      </div>
+      <div class="col-6 col-md-4 col-lg-3">
+        <img src="Spa day 🧖🏾_♀️.jpg" class="gallery-img w-100" alt="g4">
+      </div>
+    </div>
+  </div>
+</section><!-- CONTACT --><section id="contact" class="py-5 bg-white">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-6">
+        <h3 style="font-family:'Playfair Display', serif;">Contact & Bookings</h3>
+        <p>Call or use the form to book your appointment.</p><form 
+  id="contactForm"
+  action="https://formspree.io/f/xkglwkyj" 
+  method="POST" 
+  class="mt-4"
+>
+    <div class="mb-3">
+        <label class="form-label">Full name</label>
+        <input class="form-control" type="text" name="fullname" required>
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Email</label>
+        <input class="form-control" type="email" name="email" required>
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Message</label>
+        <textarea class="form-control" name="message" rows="4" required></textarea>
+    </div>
+
+    <!-- OPTIONAL redirect after submission -->
+    <input type="hidden" name="_redirect" value="https://yourwebsite.com/thank-you.html">
+
+    <button class="btn btn-accent" type="submit">Send Message</button>
+</form>
+
+  </div>
+  <div class="col-lg-6">
+    
+    <p><strong>Phone:</strong> +1 (555) 123-4567</p>
+    <p><strong>Email:</strong> hello@firaelite.com</p>
+
+    
+  </div>
+</div>
+
+  </div>
+  
+      <div class="modal fade" id="formModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Complete Your Booking</h5>
+                    <button class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form action="https://formspree.io/f/xkglwkyj" method="POST">
+
+    <label class="form-label">Full Name</label>
+    <input class="form-control" type="text" name="fullname" required>
+
+     <label class="form-label">Phone Number</label>
+    <input class="form-control" type="text" name="phoneno" required>
+
+    <label class="form-label mt-3">Massage Type</label>
+    <select class="form-control" name="massage_type" required>
+        <option value="Full Body Massage">Full Body Massage</option>
+        <option value="Deep Tissue Massage">Deep Tissue Massage</option>
+        <option value="Couple Ritual">Couple Ritual</option>
+    </select>
+
+    
+
+    <label class="form-label">Preferred Date</label>
+    <input class="form-control" type="date" name="preferred_date" required>
+
+    <button class="btn btn-gold w-100 mt-4">Submit Booking</button>
+</form>
+              </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- BOOKING MODAL -->
+    <div class="modal fade" id="bookingModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title">Booking Agreement</h5>
+                    <button class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+
+                <div class="modal-body">
+                    <div class="pay-box">
+                        <strong>Important:</strong> You must pay <strong>60% upfront</strong> to secure your booking.
+                    </div>
+
+                    <p>Please agree to our terms and conditions before proceeding.</p>
+
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="agreeCheck">
+                        <label class="form-check-label" for="agreeCheck">
+                            I understand and agree to the payment and booking terms.
+                        </label>
+                    </div>
+
+                    <button id="proceedBtn" class="btn btn-gold w-100 mt-3" disabled>Proceed to Booking Form</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section><!-- FOOTER --><footer>
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-md-6">
+        <h5 style="font-family:'Playfair Display', serif;">Fira Elite Spa & Massage</h5>
+        <p class="mb-0">Luxury massage & wellness center — relax, restore, renew.</p>
+      </div>
+      <div class="col-md-6 text-md-end">
+        <small>© <span id="year"></span> Fira Elite Spa & Massage • All rights reserved</small>
+      </div>
+    </div>
+  </div>
+
+
+</footer><!-- Bootstrap JS --><script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script><script>
+  // Set dynamic year
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Smooth scrolling for internal links
+  document.querySelectorAll('a[href^="#"]').forEach(a=>{
+    a.addEventListener('click', function(e){
+      const targetId = this.getAttribute('href').slice(1);
+      if(!targetId) return;
+      const target = document.getElementById(targetId);
+      if(target){
+        e.preventDefault();
+        const yOffset = -70; // offset for sticky navbar
+        const y = target.getBoundingClientRect().top + window.pageYOffset + yOffset;
+        window.scrollTo({top:y, behavior:'smooth'});
+      }
+    })
+  });
+
+  
+  const agreeCheck = document.getElementById("agreeCheck");
+        const proceedBtn = document.getElementById("proceedBtn");
+
+        agreeCheck.addEventListener("change", () => {
+            proceedBtn.disabled = !agreeCheck.checked;
+        });
+
+        proceedBtn.addEventListener("click", () => {
+            const bookingModal = bootstrap.Modal.getInstance(document.getElementById("bookingModal"));
+            bookingModal.hide();
+
+            const formModal = new bootstrap.Modal(document.getElementById("formModal"));
+            formModal.show();
+        });
+</script></body>
+</html>
